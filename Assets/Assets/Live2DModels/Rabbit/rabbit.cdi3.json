@@ -1,0 +1,17 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "Breath"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "EarMove"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": []
+}
